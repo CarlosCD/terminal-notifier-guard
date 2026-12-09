@@ -42,7 +42,7 @@ $ gem install terminal-notifier-guard
 Or add it to your Gemfile:
 
 ```ruby
-gem 'terminal-notifier-guard', '~> 1.6.1'
+gem 'terminal-notifier-guard', '~> 1.7.2'
 ```
 
 
