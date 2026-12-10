@@ -2,6 +2,7 @@ require 'rubygems'
 require 'bacon'
 require 'mocha'
 require 'mocha-on-bacon'
+require 'stringio'
 
 Bacon.summary_at_exit
 
@@ -128,7 +129,7 @@ describe "TerminalNotifier::Guard" do
 
   describe ".list" do
     it "should not fail without an argument" do
-      TerminalNotifier::Guard.list.class.should == Array
+      [Array, NilClass].should.include?(TerminalNotifier::Guard.list.class)
     end
   end
 

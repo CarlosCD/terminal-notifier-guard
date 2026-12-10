@@ -4,7 +4,7 @@ require File.expand_path('../lib/terminal-notifier-guard', __FILE__)
 Gem::Specification.new do |gem|
   gem.name             = "terminal-notifier-guard"
   gem.version          = TerminalNotifier::Guard::VERSION
-  gem.summary          = 'Send User Notifications on Mac OS X 10.8 - with status icons.'
+  gem.summary          = 'Send user Notifications on macOS - with status icons.'
   gem.authors          = ["CarlosCD", "Eloy Duran", "Wouter de Vos"]
   gem.email            = ["wouter@springest.com"]
   gem.license          = 'MIT'
@@ -15,8 +15,9 @@ Gem::Specification.new do |gem|
 
   gem.extra_rdoc_files = ['README.md']
 
-  gem.add_development_dependency 'rake'
   gem.add_development_dependency 'bacon'
+  gem.add_development_dependency 'irb'
   gem.add_development_dependency 'mocha'
   gem.add_development_dependency 'mocha-on-bacon'
+  gem.add_development_dependency 'rake'
 end

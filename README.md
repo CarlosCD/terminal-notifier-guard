@@ -128,6 +128,11 @@ that Terminal Notifier fails when run from Tmux without
 `reattach-to-user-namespace` installed. See this
 [comment](https://github.com/julienXX/terminal-notifier/issues/115#issuecomment-104214742) for details.
 
+## Specs
+
+Run bundler (`bundle install`) to install gem dependencies, and then:
+
+    rake
 
 ## License
 
